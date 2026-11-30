@@ -1,1 +1,416 @@
-[]
+[
+  {
+    "id": "sabah-01",
+    "title": "أصبحنا وأصبح الملك لله",
+    "subtitle": "أذكار الصباح",
+    "category": "أذكار الصباح",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/sabah-01-asbahna.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "sabah-02",
+    "title": "أستغفر الله العظيم",
+    "subtitle": "أذكار الصباح",
+    "category": "أذكار الصباح",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/sabah-02-istighfar.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "sabah-03",
+    "title": "آية الكرسي",
+    "subtitle": "أذكار الصباح",
+    "category": "أذكار الصباح",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/sabah-03-kursi.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "sabah-04",
+    "title": "بك أصبحنا",
+    "subtitle": "أذكار الصباح",
+    "category": "أذكار الصباح",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/sabah-04-bika.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "sabah-05",
+    "title": "رضيت بالله رباً",
+    "subtitle": "أذكار الصباح",
+    "category": "أذكار الصباح",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/sabah-05-raditu.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "sabah-06",
+    "title": "سبحان الله وبحمده",
+    "subtitle": "100 مرة — أذكار الصباح",
+    "category": "أذكار الصباح",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/sabah-06-subhan100.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "sabah-07",
+    "title": "يا حي يا قيوم",
+    "subtitle": "أذكار الصباح",
+    "category": "أذكار الصباح",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/sabah-07-hayyu.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "masaa-01",
+    "title": "أمسينا وأمسى الملك لله",
+    "subtitle": "أذكار المساء",
+    "category": "أذكار المساء",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/masaa-01-amsayna.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "masaa-02",
+    "title": "المعوذات",
+    "subtitle": "أذكار المساء",
+    "category": "أذكار المساء",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/masaa-02-muawwidhat.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "masaa-03",
+    "title": "أعوذ بكلمات الله التامات",
+    "subtitle": "أذكار المساء",
+    "category": "أذكار المساء",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/masaa-03-kalimat.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "masaa-04",
+    "title": "بسم الله الذي لا يضر",
+    "subtitle": "أذكار المساء",
+    "category": "أذكار المساء",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/masaa-04-bismillah.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "masaa-05",
+    "title": "بك أمسينا",
+    "subtitle": "أذكار المساء",
+    "category": "أذكار المساء",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/masaa-05-bika.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "sleep-01",
+    "title": "باسمك اللهم أموت وأحيا",
+    "subtitle": "أذكار النوم",
+    "category": "أذكار النوم",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/sleep-01-bismika.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "sleep-02",
+    "title": "أسلمت نفسي إليك",
+    "subtitle": "أذكار النوم",
+    "category": "أذكار النوم",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/sleep-02-aslamtu.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "dhikr-01",
+    "title": "سبحان الله وبحمده",
+    "subtitle": "33 مرة",
+    "category": "أذكار",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/dhikr-01-subhanallah.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "dhikr-02",
+    "title": "الحمد لله",
+    "subtitle": "33 مرة",
+    "category": "أذكار",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/dhikr-02-alhamdulillah.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "dhikr-03",
+    "title": "الله أكبر",
+    "subtitle": "33 مرة",
+    "category": "أذكار",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/dhikr-03-allahu-akbar.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "dhikr-04",
+    "title": "لا إله إلا الله",
+    "subtitle": "33 مرة",
+    "category": "أذكار",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/dhikr-04-la-ilaha.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "dhikr-05",
+    "title": "أستغفر الله",
+    "subtitle": "33 مرة",
+    "category": "أذكار",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/dhikr-05-istighfar.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "dhikr-06",
+    "title": "تسبيح بعد الصلاة",
+    "subtitle": "100 مرة",
+    "category": "أذكار",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/dhikr-06-after-prayer.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "dhikr-07",
+    "title": "الصلاة على النبي ﷺ",
+    "subtitle": "33 مرة",
+    "category": "أذكار",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/dhikr-07-salawat33.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "dhikr-08",
+    "title": "سبحان الله",
+    "subtitle": "33 مرة",
+    "category": "أذكار",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/dhikr-08-subhan33.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "dhikr-09",
+    "title": "أستغفر الله",
+    "subtitle": "33 مرة",
+    "category": "أذكار",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/dhikr-09-istighfar33.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "dhikr-10",
+    "title": "الباقيات الصالحات",
+    "subtitle": "33 مرة",
+    "category": "أذكار",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/dhikr-10-baqiyat.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "dhikr-11",
+    "title": "Every salawat is a step across the Sirat",
+    "subtitle": "الصلاة على النبي ﷺ",
+    "category": "أذكار",
+    "duration": "01:01",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/dhikr-11-sirat.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "quran-01",
+    "title": "خواتيم سورة البقرة",
+    "subtitle": "قرآن كريم",
+    "category": "قرآن",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/quran-01-khawatim.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "quran-02",
+    "title": "سورة الملك",
+    "subtitle": "قرآن كريم",
+    "category": "قرآن",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/quran-02-mulk.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "quran-03",
+    "title": "سورة الكهف",
+    "subtitle": "قرآن كريم",
+    "category": "قرآن",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/quran-03-kahf.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "quran-04",
+    "title": "خيركم من تعلّم القرآن وعلّمه",
+    "subtitle": "حديث نبوي",
+    "category": "قرآن",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/quran-04-khayrukum.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "quran-05",
+    "title": "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا",
+    "subtitle": "آية قرآنية",
+    "category": "قرآن",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/quran-05-usr.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "hadith-01",
+    "title": "تبسّمك في وجه أخيك صدقة",
+    "subtitle": "حديث نبوي",
+    "category": "أحاديث",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/hadith-01-tabassum.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "hadith-02",
+    "title": "خير الأعمال أدومها وإن قلّ",
+    "subtitle": "حديث نبوي",
+    "category": "أحاديث",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/hadith-02-adawmuha.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "hadith-03",
+    "title": "فضل المسجد",
+    "subtitle": "حديث نبوي",
+    "category": "أحاديث",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/hadith-03-masjid.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "hadith-04",
+    "title": "من صلّى البردين دخل الجنة",
+    "subtitle": "حديث نبوي",
+    "category": "أحاديث",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/hadith-04-bardayn.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "hadith-05",
+    "title": "الطهور شطر الإيمان",
+    "subtitle": "حديث نبوي",
+    "category": "أحاديث",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/hadith-05-tuhur.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "asma-01",
+    "title": "أسماء الله الحسنى — الجزء الأول",
+    "subtitle": "من أسماء الله الحسنى",
+    "category": "أسماء الله الحسنى",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/asma-01.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "asma-02",
+    "title": "أسماء الله الحسنى — الجزء الثاني",
+    "subtitle": "من أسماء الله الحسنى",
+    "category": "أسماء الله الحسنى",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/asma-02.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "asma-03",
+    "title": "أسماء الله الحسنى — الجزء الثالث",
+    "subtitle": "من أسماء الله الحسنى",
+    "category": "أسماء الله الحسنى",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/asma-03.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "asma-04",
+    "title": "أسماء الله الحسنى — الجزء الرابع",
+    "subtitle": "من أسماء الله الحسنى",
+    "category": "أسماء الله الحسنى",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/asma-04.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "asma-05",
+    "title": "أسماء الله الحسنى — الجزء الخامس",
+    "subtitle": "من أسماء الله الحسنى",
+    "category": "أسماء الله الحسنى",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/asma-05.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "asma-06",
+    "title": "أسماء الله الحسنى — الجزء السادس",
+    "subtitle": "من أسماء الله الحسنى",
+    "category": "أسماء الله الحسنى",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/asma-06.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "asma-07",
+    "title": "أسماء الله الحسنى — الجزء السابع",
+    "subtitle": "من أسماء الله الحسنى",
+    "category": "أسماء الله الحسنى",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/asma-07.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "asma-08",
+    "title": "أسماء الله الحسنى — الجزء الثامن",
+    "subtitle": "من أسماء الله الحسنى",
+    "category": "أسماء الله الحسنى",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/asma-08.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "asma-09",
+    "title": "أسماء الله الحسنى — الجزء التاسع",
+    "subtitle": "من أسماء الله الحسنى",
+    "category": "أسماء الله الحسنى",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/asma-09.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "asma-10",
+    "title": "أسماء الله الحسنى — الجزء العاشر",
+    "subtitle": "من أسماء الله الحسنى",
+    "category": "أسماء الله الحسنى",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/asma-10.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "dua-01",
+    "title": "اللهم آمين يا رب العالمين",
+    "subtitle": "دعاء",
+    "category": "دعاء",
+    "duration": "00:14",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/dua-01-amin.mp4",
+    "thumbnailUrl": ""
+  }
+]
