@@ -754,5 +754,23 @@
     "duration": "00:16",
     "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/hadith-13-wudu.mp4",
     "thumbnailUrl": ""
+  },
+  {
+    "id": "mawiza-08",
+    "title": "الاستغفار",
+    "subtitle": "مواعظ قرآنية",
+    "category": "مواعظ قرآنية",
+    "duration": "00:57",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/mawiza-08-istighfar.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "quran-08",
+    "title": "معاني كلمات من سورة الأنعام",
+    "subtitle": "قرآن",
+    "category": "قرآن",
+    "duration": "00:43",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/quran-08-anam.mp4",
+    "thumbnailUrl": ""
   }
 ]
