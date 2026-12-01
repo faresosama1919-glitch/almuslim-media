@@ -745,5 +745,14 @@
     "duration": "01:02",
     "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/sabah-08-ilman.mp4",
     "thumbnailUrl": ""
+  },
+  {
+    "id": "hadith-13",
+    "title": "دعاء بعد الوضوء",
+    "subtitle": "أحاديث",
+    "category": "أحاديث",
+    "duration": "00:16",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/hadith-13-wudu.mp4",
+    "thumbnailUrl": ""
   }
 ]
