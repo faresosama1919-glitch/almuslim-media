@@ -448,5 +448,32 @@
     "duration": "00:32",
     "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/khawater-02-tadhkira.mp4",
     "thumbnailUrl": ""
+  },
+  {
+    "id": "dhikr-14",
+    "title": "حسبنا الله ونعم الوكيل",
+    "subtitle": "أذكار",
+    "category": "أذكار",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/dhikr-14-hasbunallah.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "khawater-03",
+    "title": "حبل النجاة",
+    "subtitle": "خواطر إيمانية",
+    "category": "خواطر إيمانية",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/khawater-03-rope-of-salvation.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "khawater-04",
+    "title": "النجاة بالدعاء",
+    "subtitle": "خواطر إيمانية",
+    "category": "خواطر إيمانية",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/khawater-04-rope-of-salvation.mp4",
+    "thumbnailUrl": ""
   }
 ]
