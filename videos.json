@@ -412,5 +412,41 @@
     "duration": "00:14",
     "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/dua-01-amin.mp4",
     "thumbnailUrl": ""
+  },
+  {
+    "id": "dhikr-12",
+    "title": "سبحان الله والحمد لله والله أكبر ولا إله إلا الله",
+    "subtitle": "أذكار",
+    "category": "أذكار",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/dhikr-12-four-adhkar-62s.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "dhikr-13",
+    "title": "الأذكار الأربعة",
+    "subtitle": "أذكار",
+    "category": "أذكار",
+    "duration": "00:55",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/dhikr-13-four-adhkar-55s.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "khawater-01",
+    "title": "فضل السجود",
+    "subtitle": "خواطر إيمانية",
+    "category": "خواطر إيمانية",
+    "duration": "00:27",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/khawater-01-sujud.mp4",
+    "thumbnailUrl": ""
+  },
+  {
+    "id": "khawater-02",
+    "title": "تذكرة",
+    "subtitle": "خواطر إيمانية",
+    "category": "خواطر إيمانية",
+    "duration": "00:32",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/khawater-02-tadhkira.mp4",
+    "thumbnailUrl": ""
   }
 ]
