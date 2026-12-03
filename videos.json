@@ -1,5 +1,149 @@
 [
   {
+    "id": "sabah-09",
+    "title": "اللهم إني أسألك العافية",
+    "subtitle": "أذكار الصباح",
+    "category": "أذكار الصباح",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/sabah-09-afiya-62s-v2.mp4",
+    "thumbnailUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/thumbnails/sabah-09.jpg"
+  },
+  {
+    "id": "sabah-10",
+    "title": "أصبحنا على فطرة الإسلام",
+    "subtitle": "أذكار الصباح",
+    "category": "أذكار الصباح",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/sabah-10-fitra-62s-v2.mp4",
+    "thumbnailUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/thumbnails/sabah-10.jpg"
+  },
+  {
+    "id": "masaa-07",
+    "title": "اللهم إني أشهدك",
+    "subtitle": "أذكار المساء",
+    "category": "أذكار المساء",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/masaa-07-ashhaduka-62s-v2.mp4",
+    "thumbnailUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/thumbnails/masaa-07.jpg"
+  },
+  {
+    "id": "masaa-08",
+    "title": "اللهم إنك عفو",
+    "subtitle": "أذكار المساء",
+    "category": "أذكار المساء",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/masaa-08-afw-62s-v2.mp4",
+    "thumbnailUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/thumbnails/masaa-08.jpg"
+  },
+  {
+    "id": "sleep-06",
+    "title": "الحمد لله الذي أطعمنا وسقانا",
+    "subtitle": "أذكار النوم",
+    "category": "أذكار النوم",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/sleep-06-ataamana-62s-v2.mp4",
+    "thumbnailUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/thumbnails/sleep-06.jpg"
+  },
+  {
+    "id": "sleep-07",
+    "title": "اللهم خلقتني وأنت تهديني",
+    "subtitle": "أذكار النوم",
+    "category": "أذكار النوم",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/sleep-07-khalaqta-62s-v2.mp4",
+    "thumbnailUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/thumbnails/sleep-07.jpg"
+  },
+  {
+    "id": "general-10",
+    "title": "الحمد لله — 33 مرة",
+    "subtitle": "أذكار",
+    "category": "أذكار",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/general-10-hamd33-62s-v2.mp4",
+    "thumbnailUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/thumbnails/general-10.jpg"
+  },
+  {
+    "id": "general-11",
+    "title": "لا إله إلا الله — 10 مرات",
+    "subtitle": "أذكار",
+    "category": "أذكار",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/general-11-tahlil10-62s-v2.mp4",
+    "thumbnailUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/thumbnails/general-11.jpg"
+  },
+  {
+    "id": "topics-14",
+    "title": "من حسن إسلام المرء تركه ما لا يعنيه",
+    "subtitle": "أحاديث",
+    "category": "أحاديث",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/topics-14-layaniehi-62s-v2.mp4",
+    "thumbnailUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/thumbnails/topics-14.jpg"
+  },
+  {
+    "id": "topics-15",
+    "title": "المؤمن القوي خير وأحب إلى الله",
+    "subtitle": "أحاديث",
+    "category": "أحاديث",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/topics-15-qawiyy-62s-v2.mp4",
+    "thumbnailUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/thumbnails/topics-15.jpg"
+  },
+  {
+    "id": "topics-16",
+    "title": "إنما الأعمال بالنيات",
+    "subtitle": "أحاديث",
+    "category": "أحاديث",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/topics-16-niyyat-62s-v2.mp4",
+    "thumbnailUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/thumbnails/topics-16.jpg"
+  },
+  {
+    "id": "topics-17",
+    "title": "خيركم خيركم لأهله",
+    "subtitle": "أحاديث",
+    "category": "أحاديث",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/topics-17-ahl-62s-v2.mp4",
+    "thumbnailUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/thumbnails/topics-17.jpg"
+  },
+  {
+    "id": "topics-18",
+    "title": "احفظ الله يحفظك",
+    "subtitle": "أحاديث",
+    "category": "أحاديث",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/topics-18-ihfaz-62s-v2.mp4",
+    "thumbnailUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/thumbnails/topics-18.jpg"
+  },
+  {
+    "id": "topics-19",
+    "title": "من كان يؤمن بالله واليوم الآخر فليكرم ضيفه",
+    "subtitle": "أحاديث",
+    "category": "أحاديث",
+    "duration": "01:02",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/topics-19-dayf-62s-v2.mp4",
+    "thumbnailUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/thumbnails/topics-19.jpg"
+  },
+  {
+    "id": "quran-09",
+    "title": "سورة الضحى",
+    "subtitle": "قرآن",
+    "category": "قرآن",
+    "duration": "01:26",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/quran-09-duha-62s-v2.mp4",
+    "thumbnailUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/thumbnails/quran-09.jpg"
+  },
+  {
+    "id": "quran-10",
+    "title": "سورة الكوثر",
+    "subtitle": "قرآن",
+    "category": "قرآن",
+    "duration": "01:20",
+    "videoUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/videos/quran-10-kawthar-62s-v2.mp4",
+    "thumbnailUrl": "https://raw.githubusercontent.com/faresosama1919-glitch/almuslim-media/main/thumbnails/quran-10.jpg"
+  },
+  {
     "id": "sabah-01",
     "title": "أصبحنا وأصبح الملك لله",
     "subtitle": "أذكار الصباح",
